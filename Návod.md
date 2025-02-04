@@ -17,24 +17,20 @@ Po spuštění aplikace se zobrazí hlavní obrazovka, která obsahuje seznam z�
 ## Správa týmů (TeamsActivity)
 Na této obrazovce můžete:
 
-1. Zobrazit seznam týmů
-Seznam týmů je načítán ze SharedPreferences. Každý tým je uložen ve formátu TeamName|logoUri.
+1. **Zobrazit seznam týmů** - Seznam týmů je načítán ze SharedPreferences. Každý tým je uložen ve formátu TeamName|logoUri.
 
-2. Přidat nový tým
-Kliknutím na tlačítko (např. FloatingActionButton) se otevře dialog pro přidání nového týmu:
+2. **Přidat nový tým** - Kliknutím na tlačítko (+) se otevře dialog pro přidání nového týmu:
 
    * Zadání názvu týmu:
 Do textového pole zadáte název týmu.
    * Výběr loga týmu:
 Kliknutím na tlačítko "Select Logo" se spustí image picker, který je implementován pomocí ActivityResultContracts.OpenDocument(). Aplikace požádá o persistabilní přístup k vybranému obrázku. Vybrané logo se poté zobrazí v dialogu a po potvrzení se uloží spolu s názvem týmu.
-Mazání a úprava týmů
-V seznamu týmů můžete vybrat konkrétní tým pro úpravu nebo odstranění. Po úpravě se seznam aktualizuje a změny se uloží do SharedPreferences.
+3. **Mazání a úprava týmů** - V seznamu týmů můžete vybrat konkrétní tým pro úpravu nebo odstranění. Po úpravě se seznam aktualizuje a změny se uloží do SharedPreferences.
 
 ## Detail zápasu (MatchDetailActivity)
 Po kliknutí na konkrétní zápas ze seznamu se otevře detailní obrazovka s informacemi o zápase:
 
-1. Základní informace
-Na této obrazovce se zobrazí:
+1. Základní informace - Na této obrazovce se zobrazí:
 
    * Týmy, které se utkaly (např. "Team A vs Team B")
    * Skóre zápasu (např. "2 - 1")
