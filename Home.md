@@ -1,0 +1,2 @@
+# Sportstracker 
+Sportstracker je mobilní aplikace pro Android, vytvořená v jazyce Kotlin, která slouží ke sledování sportovních zápasů, ukládání statistik a přidávání vzpomínek (například fotografií) k jednotlivým zápasům. Aplikace využívá Room pro práci s databází, Kotlin coroutines pro asynchronní operace a Material Components pro moderní uživatelské rozhraní.
